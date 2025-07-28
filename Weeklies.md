@@ -89,28 +89,6 @@
 - **What work did you complete last week?**
 - **Are you facing any problem or issues?**
 - **What you have planned to this week?**
-## Week 1
-### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
-
-### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
-
-### Camila
-
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
-
-### Alejandro Arteaga
-
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
 
 ## Week 5
 ### Emmanuel
