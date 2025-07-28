@@ -5,9 +5,9 @@
 - **What you have planned to this week?**
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Formed teams, talked about what could we possibly do for a project, debated between the options, chose one democratically.
+- **Are you facing any problem or issues?** Not too many, just to pick our project.
+- **What you have planned to this week?** I've planned to be a week ahead for the rest of the semester so I can give it some proper thought about what we need to deliver.
 
 ### Camila
 
@@ -28,9 +28,9 @@
 - **What you have planned to this week?**
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** As I mentioned, I've made a vison board draft for what we needed to do for next week and then disccussed and perfectionated it on class with the new information the teacher gave us.
+- **Are you facing any problem or issues?** Keeping in touch with changes and remarks done for the project
+- **What you have planned to this week?** To be fully inmersed in the project, knowledge wise and more pro-active in the group
 
 ### Camila
 
