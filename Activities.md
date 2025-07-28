@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html>
-<h1>Activities</h1>
 <h2>1.Team members</h2>
 <p>Alejandro</p>
 <p>Camila</p>
