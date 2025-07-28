@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
 <h2>1.Team members</h2>
-<p>Alejandro</p>
-<p>Camila</p>
+<p>Alejandro Jaramillo Rodriguez</p>
+<p>Camila Velez Garcia</p>
 <p>Alejandro Arteaga Herrera</p>
 <p>Emmanuel Alvarez Castrillon</p>
 <h2>2.Product vision board</h2>
