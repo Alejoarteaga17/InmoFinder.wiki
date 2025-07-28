@@ -1,3 +1,9 @@
-## Welcome to the **InmoFinder** wiki!
+# Welcome to the **InmoFinder** wiki!
 
-Here we'll be uploading our project documentation and updates.
+**What´s InmoFinder?** is a web-based real estate platform designed to simplify the process of buying, selling, and renting properties. It offers a seamless experience for both property seekers and real estate professionals by combining verified listings & intuitive search tools.
+
+## Team Members
+- Emmanuel Alvarez
+- Camila Vélez
+- Alejandro Jaramillo
+- Alejandro Arteaga
