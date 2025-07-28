@@ -17,9 +17,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**: We formed teams, talked about what we wanted to do for ​​our project and thought some ideas we could develop
-- **Are you facing any problem or issues?** 
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We formed teams, talked about what we wanted to do for ​​our project and thought some ideas we could develop, we choose one of the ideas we talked about
+- **Are you facing any problem or issues?**: We struggled defining the topic of the project
+- **What you have planned to this week?**: Start making the product vision board
 
 ## Week 2
 ### Emmanuel
@@ -40,9 +40,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We confirmed the project, created the gitHub repository and finished the product vision board
+- **Are you facing any problem or issues?**: I had problems making the sketch for our wiki
+- **What you have planned to this week?**: Start making requirements for our app
 
 ## Week 3
 ### Emmanuel
