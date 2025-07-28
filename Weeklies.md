@@ -17,8 +17,8 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
+- **What work did you complete last week?**: We formed teams, talked about what we wanted to do for ​​our project and thought some ideas we could develop
+- **Are you facing any problem or issues?** 
 - **What you have planned to this week?**
 
 ## Week 2
