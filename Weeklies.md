@@ -11,9 +11,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**  I reviewed past examples to get inspiration and shared a few ideas during our team discussions. I helped facilitate communication within the group so we could reach a clear decision on the project topic.
+- **Are you facing any problem or issues?** Nothing major, though at first it was a bit difficult to visualize how each idea could develop into a full project.
+- **What you have planned to this week?** I want to help define the initial structure of our project and begin outlining tasks so we have a clearer path moving forward.
 
 ### Alejandro Arteaga
 
@@ -34,9 +34,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** I contributed to finalizing our project idea and helped review and give feedback on the product vision board. I’ve also been studying some basic HTML on my own to be more prepared for the technical part of the project.
+- **Are you facing any problem or issues?** No major issues, but I want to make sure I stay updated with any changes or feedback related to the project.
+- **What you have planned to this week?** This week I plan to stay fully engaged with the project, keep learning about HTML, and start helping with the requirements for the app.
 
 ### Alejandro Arteaga
 
