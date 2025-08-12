@@ -1,4 +1,4 @@
-# Deliverable 1 — Project Definition & Software Requirements Specification (SRS) — Inmofinder
+Project Definition & Software Requirements Specification (SRS)
 
 ## 1. Introduction
 
