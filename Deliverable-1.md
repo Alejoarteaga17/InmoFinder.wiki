@@ -128,52 +128,52 @@ Inmofinder is a web application that allows users to search, publish, and manage
 ## 3. Specific Requirements
 
 ### 3.1 Functional Requirements
-FN-01 – The Inmofinder system shall allow users to search for properties without registration.  
-FN-02 – The Inmofinder system shall allow filtering search results by price, location, property type, number of rooms, area (m²), availability date, and additional features (e.g., garage, pets).  
-FN-03 – The Inmofinder system shall display property details including gallery of images, videos, full description, price, contact button, and location on a map.  
-FN-04 – The Inmofinder system shall allow registered agents to publish properties with images, description, amenities, geolocation, and contact data.  
-FN-05 – The Inmofinder system shall allow owners to edit or delete their own property listings.  
-FN-06 – The Inmofinder system shall allow users to mark properties as favorites and view them in a personal list.  
-FN-07 – The Inmofinder system shall integrate Google Maps API (or any maps API) to geolocate and show property positions.  
-FN-08 – The Inmofinder system shall import property listings from authorized external websites using web scraping processes, apply normalization rules, and deduplicate existing listings.  
-FN-09 – The Inmofinder system shall provide property recommendations to users based on their search and browsing history or using an AI-based recommendation engine.  
-FN-10 – The Inmofinder system shall allow advanced search combining multiple filters, full-text search on descriptions, and geospatial radius queries.  
-FN-11 – The Inmofinder system shall allow administrators to manage (approve/reject/edit/delete) property listings and users, and to see audit logs of actions.  
-FN-12 – The Inmofinder system shall allow users to register to access full functionality or roles.  
-FN-13 – The Inmofinder system shall allow uploading up to 10 images per property and generate resized thumbnails and optimized web formats.  
-FN-14 – The Inmofinder system shall have a responsive UI that adapts to desktop and mobile and supports different screens.  
-FN-15 – The Inmofinder system shall allow users to report suspicious listings and flag them for moderation.  
-FN-16 – The Inmofinder system shall implement rate-limiting and anti-scraping protections on its own public endpoints to prevent abuse.  
-FN-17 – The Inmofinder system shall provide role-based access control (RBAC) for actions (buyer, owner, agent, admin).  
-FN-18 – The Inmofinder system shall maintain an audit trail for critical operations (create/edit/delete listing, user verification, agent payments).  
-FN-19 – The Inmofinder system shall send a confirmation email to registered users.  
-FN-20 – The Inmofinder system shall allow users to sign up using Google, Facebook, or email/password.  
+**FN-01** – The Inmofinder system shall allow users to search for properties without registration.  
+**FN-02** – The Inmofinder system shall allow filtering search results by price, location, property type, number of rooms, area (m²), availability date, and additional features (e.g., garage, pets).  
+**FN-03** – The Inmofinder system shall display property details including gallery of images, videos, full description, price, contact button, and location on a map.  
+**FN-04** – The Inmofinder system shall allow registered agents to publish properties with images, description, amenities, geolocation, and contact data.  
+**FN-05** – The Inmofinder system shall allow owners to edit or delete their own property listings.  
+**FN-06** – The Inmofinder system shall allow users to mark properties as favorites and view them in a personal list.  
+**FN-07** – The Inmofinder system shall integrate Google Maps API (or any maps API) to geolocate and show property positions.  
+**FN-08** – The Inmofinder system shall import property listings from authorized external websites using web scraping processes, apply normalization rules, and deduplicate existing listings.  
+**FN-09** – The Inmofinder system shall provide property recommendations to users based on their search and browsing history or using an AI-based recommendation engine.  
+**FN-10** – The Inmofinder system shall allow advanced search combining multiple filters, full-text search on descriptions, and geospatial radius queries.  
+**FN-11** – The Inmofinder system shall allow administrators to manage (approve/reject/edit/delete) property listings and users, and to see audit logs of actions.  
+**FN-12** – The Inmofinder system shall allow users to register to access full functionality or roles.  
+**FN-13** – The Inmofinder system shall allow uploading up to 10 images per property and generate resized thumbnails and optimized web formats.  
+**FN-14** – The Inmofinder system shall have a responsive UI that adapts to desktop and mobile and supports different screens.  
+**FN-15** – The Inmofinder system shall allow users to report suspicious listings and flag them for moderation.  
+**FN-16** – The Inmofinder system shall implement rate-limiting and anti-scraping protections on its own public endpoints to prevent abuse.  
+**FN-17** – The Inmofinder system shall provide role-based access control (RBAC) for actions (buyer, owner, agent, admin).  
+**FN-18** – The Inmofinder system shall maintain an audit trail for critical operations (create/edit/delete listing, user verification, agent payments).  
+**FN-19** – The Inmofinder system shall send a confirmation email to registered users.  
+**FN-20** – The Inmofinder system shall allow users to sign up using Google, Facebook, or email/password.  
 
 ---
 
 ### 3.2 Usability Requirements
-US-01 – The Inmofinder system shall load the initial search results page in less than 3 seconds for 95% of requests in typical network conditions (4G / broadband).  
-US-02 – The Inmofinder system shall comply with WCAG 2.1 Level AA for core flows (search, view, contact).  
-US-03 – The Inmofinder system shall allow a user to reach a property detail page in no more than 5 clicks from the homepage for 100% of main flows.  
-US-04 – As a registered user I want to watch my favorite properties list in my profile.  
-US-05 – The Inmofinder system shall provide inline help (tooltips) on forms and a short onboarding checklist for first-time agents.  
+**US-01** – The Inmofinder system shall load the initial search results page in less than 3 seconds for 95% of requests in typical network conditions (4G / broadband).  
+**US-02** – The Inmofinder system shall comply with WCAG 2.1 Level AA for core flows (search, view, contact).  
+**US-03** – The Inmofinder system shall allow a user to reach a property detail page in no more than 5 clicks from the homepage for 100% of main flows.  
+**US-04** – As a registered user I want to watch my favorite properties list in my profile.  
+**US-05** – The Inmofinder system shall provide inline help (tooltips) on forms and a short onboarding checklist for first-time agents.  
 
 ---
 
 ### 3.3 Logical Database Requirements
-DB-01 – All user profiles in the database shall have a unique identifier (email or ID) to ensure data integrity and avoid duplicate records.  
-DB-02 – Inmofinder administrators shall have the ability to query stored property data in the database to generate reports and analyze market trends.  
-DB-03 – The Agent entity shall be linked to the Authentication entity, allowing verification of the agent's identity before publishing or modifying property listings.  
-DB-04 – The database shall be updated when creating, editing, or deleting property listings and user profiles.  
-DB-05 – Regular users shall only be able to view their own saved properties and alerts, and modify their own account information.  
+**DB-01** – All user profiles in the database shall have a unique identifier (email or ID) to ensure data integrity and avoid duplicate records.  
+**DB-02** – Inmofinder administrators shall have the ability to query stored property data in the database to generate reports and analyze market trends.  
+**DB-03** – The Agent entity shall be linked to the Authentication entity, allowing verification of the agent's identity before publishing or modifying property listings.  
+**DB-04** – The database shall be updated when creating, editing, or deleting property listings and user profiles.  
+**DB-05** – Regular users shall only be able to view their own saved properties and alerts, and modify their own account information.  
 
 ---
 
 ### 3.4 Constraints
-- Availability: SLA target ≥ 99.5%; maintenance windows scheduled outside peak hours.  
-- Scraping: only from authorized sources; must respect robots.txt and TOS; logs kept per source.  
-- Security: encryption at rest (AES-256) for sensitive fields and TLS 1.2+ in transit.  
-- Scalability: service-oriented architecture to allow horizontal scaling of workers and API.  
-- Retention: soft-delete data with 90 days retention before permanent removal.  
-- Sessions: expire after 30 minutes of inactivity; refresh token with configurable expiration.  
-- Legal: explicit consent registration before storing and processing personal data.  
+- **Availability**: SLA target ≥ 99.5%; maintenance windows scheduled outside peak hours.  
+- **Scraping**: only from authorized sources; must respect robots.txt and TOS; logs kept per source.  
+- **Security**: encryption at rest (AES-256) for sensitive fields and TLS 1.2+ in transit.  
+- **Scalability**: service-oriented architecture to allow horizontal scaling of workers and API.  
+- **Retention**: soft-delete data with 90 days retention before permanent removal.  
+- **Sessions**: expire after 30 minutes of inactivity; refresh token with configurable expiration.  
+- **Legal**: explicit consent registration before storing and processing personal data.  
