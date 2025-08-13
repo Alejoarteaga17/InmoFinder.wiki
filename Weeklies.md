@@ -1,8 +1,10 @@
 ## Week 1
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Last week, I presented to my team. We discussed several ideas about the project, and we voted on which idea we were going to implement.
+
+- **Are you facing any problem or issues?** The only problem I see is that everyone has their own idea for the project. It's still a bit abstract. What we need to do next week is better define and design the project.
+
+- **What you have planned to this week?** Think about the project and how we can design and implement it.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?** Formed teams, talked about what could we possibly do for a project, debated between the options, chose one democratically.
@@ -23,9 +25,9 @@
 
 ## Week 2
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** We finished the product vision board, and we also developed a solid idea of what our project will look like. I also helped organize the GitHub wiki.
+- **Are you facing any problem or issues?** The only problem was prioritizing our project requirements, since as a beginner, you think everything is important.
+- **What you have planned to this week?** I'll study the technologies we can use to complete the project.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?** As I mentioned, I've made a vison board draft for what we needed to do for next week and then disccussed and perfectionated it on class with the new information the teacher gave us.
