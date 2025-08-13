@@ -10,7 +10,7 @@
 
 ### What should we stop doing ?
 
-1.Don't constantly confirm dates in Excel to avoid delays in our deliveries.
+1. Don't constantly confirm dates in Excel to avoid delays in our deliveries.
 
 # Retrospective Delivery 2
 ### What should we keep doing ?
