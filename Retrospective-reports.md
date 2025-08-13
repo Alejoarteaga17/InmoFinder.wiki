@@ -7,10 +7,11 @@
 
 1. Start working and checking on our deliverables earlier to have more time to ask questions and write a better doc.
 2. Start researching APIs or functionalities that may be more complicated to develop.
+3. We need to define the basic roles of each team member for the semester.
 
 ### What should we stop doing ?
 
-1. Don't constantly confirm dates in Excel to avoid delays in our deliveries.
+1. Don't constantly confirm dates in Excel so we avoid delays in our deliveries.
 
 # Retrospective Delivery 2
 ### What should we keep doing ?
