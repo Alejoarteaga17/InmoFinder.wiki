@@ -59,15 +59,15 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We defined some requirements that our project should have.
+- **Are you facing any problem or issues?**: We had trouble deciding which requirements to define.
+- **What you have planned to this week?**: Start with delivery 1 and the project development plan.
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We started to think and write the different requirements for the project.
+- **Are you facing any problem or issues?**: We weren't clear on how to formulate the requirements and how the FR should be.
+- **What you have planned to this week?**: Start the D1, start looking up information about our project and how to start developing.
 
 ## Week 4
 ### Emmanuel
@@ -82,15 +82,15 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: I did my assigned part of the delivery and we finished the document, I helped with the initial development.
+- **Are you facing any problem or issues?**: Time management for the delivery.
+- **What you have planned to this week?**: Search for visual ideas for the app and share them with my team.
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: I did my part of deliverable 1 and the basis of the project
+- **Are you facing any problem or issues?**: Some errors with initial development and delivery time management
+- **What you have planned to this week?**: Continue developing the app and searching for ideas/information.
 
 ## Week 5
 ### Emmanuel
