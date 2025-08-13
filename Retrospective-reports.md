@@ -1,15 +1,16 @@
 # Retrospective Delivery 1
 ### What should we keep doing ?
 
-1. 
+1. Have constant communication on WhatsApp to see how our teammates are doing with their tasks and investigations about the project so we can help each other out.
 
 ### What should we start doing ?
 
-1.
+1. Start working and checking on our deliverables earlier to have more time to ask questions and write a better doc.
+2. Start researching APIs or functionalities that may be more complicated to develop.
 
 ### What should we stop doing ?
 
-1.
+1.Don't constantly confirm dates in Excel to avoid delays in our deliveries.
 
 # Retrospective Delivery 2
 ### What should we keep doing ?
