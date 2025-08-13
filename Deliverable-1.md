@@ -170,14 +170,13 @@ Inmofinder is a web application that allows users to search, publish, and manage
 ---
 
 ### 3.4 Constraints
-
-**CR-01** - The system must obtain explicit user consent before storing or processing any personal data.
-**CR-02** - The system must retrieve data only from pre-approved sources and in full compliance with each source’s robots.txt directives and Terms of Service. 
-**CR-03** - The system must store all sensitive data fields in encrypted form using an encryption algorithm with a key size of at least 256 bits, and shall transmit all data over secure channels using TLS version 1.2 or higher.
-**CR-04** - The system shall support horizontal scaling of both data processing components and API endpoints without service interruption under increased load.
-**CR-05** - The system shall retain soft-deleted records for a minimum of 90 days before permanent deletion.
-**CR-06** - The system shall automatically terminate a user session after 30 minutes of inactivity and shall support session renewal via refresh tokens with a configurable expiration period. 
-**CR-07** - The system shall maintain an uptime of at least 99.5% per calendar month, excluding scheduled maintenance, which shall occur only outside designated peak usage hours.
+- **CR-01** - The system must obtain explicit user consent before storing or processing any personal data.
+- **CR-02** - The system must retrieve data only from pre-approved sources and in full compliance with each source’s robots.txt directives and Terms of Service. 
+- **CR-03** - The system must store all sensitive data fields in encrypted form using an encryption algorithm with a key size of at least 256 bits, and shall transmit all data over secure channels using TLS version 1.2 or higher.
+- **CR-04** - The system shall support horizontal scaling of both data processing components and API endpoints without service interruption under increased load.
+- **CR-05** - The system shall retain soft-deleted records for a minimum of 90 days before permanent deletion.
+- **CR-06** - The system shall automatically terminate a user session after 30 minutes of inactivity and shall support session renewal via refresh tokens with a configurable expiration period. 
+- **CR-07** - The system shall maintain an uptime of at least 99.5% per calendar month, excluding scheduled maintenance, which shall occur only outside designated peak usage hours.
 
 ## 4. Video 
 
