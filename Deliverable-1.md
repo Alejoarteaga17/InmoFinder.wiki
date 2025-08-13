@@ -170,7 +170,6 @@ Inmofinder is a web application that allows users to search, publish, and manage
 ---
 
 ### 3.4 Constraints
-
 **CR-01** - The system must obtain explicit user consent before storing or processing any personal data.
 **CR-02** - The system must retrieve data only from pre-approved sources and in full compliance with each source’s robots.txt directives and Terms of Service. 
 **CR-03** - The system must store all sensitive data fields in encrypted form using an encryption algorithm with a key size of at least 256 bits, and shall transmit all data over secure channels using TLS version 1.2 or higher.
