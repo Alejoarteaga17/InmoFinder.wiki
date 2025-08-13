@@ -130,7 +130,7 @@ Inmofinder is a web application that allows users to search, publish, and manage
 ### 3.1 Functional Requirements
 **FN-01** – The Inmofinder system shall allow users to search for properties without registration.  
 **FN-02** – The Inmofinder system shall allow filtering search results by price, location, property type, number of rooms, area (m²), availability date, and additional features (e.g., garage, pets).  
-**FN-03** – The Inmofinder system shall display property details including gallery of images, videos, full description, price, contact button, and location on a map.  
+**FN-03** – The Inmofinder system shall display property details including gallery of images, videos, full description, price, contact button, and location on a map, contact details will only be shown to registered users.  
 **FN-04** – The Inmofinder system shall allow registered agents to publish properties with images, description, amenities, geolocation, and contact data.  
 **FN-05** – The Inmofinder system shall allow owners to edit or delete their own property listings.  
 **FN-06** – The Inmofinder system shall allow users to mark properties as favorites and view them in a personal list.  
@@ -139,7 +139,7 @@ Inmofinder is a web application that allows users to search, publish, and manage
 **FN-09** – The Inmofinder system shall provide property recommendations to users based on their search and browsing history or using an AI-based recommendation engine.  
 **FN-10** – The Inmofinder system shall allow advanced search combining multiple filters, full-text search on descriptions, and geospatial radius queries.  
 **FN-11** – The Inmofinder system shall allow administrators to manage (approve/reject/edit/delete) property listings and users, and to see audit logs of actions.  
-**FN-12** – The Inmofinder system shall allow users to register to access full functionality or roles.  
+**FN-12** – The Inmofinder system shall allow users to register to access full functionality or roles and grants access to contact property owners/agents.  
 **FN-13** – The Inmofinder system shall allow uploading up to 10 images per property and generate resized thumbnails and optimized web formats.  
 **FN-14** – The Inmofinder system shall have a responsive UI that adapts to desktop and mobile and supports different screens.  
 **FN-15** – The Inmofinder system shall allow users to report suspicious listings and flag them for moderation.  
@@ -179,3 +179,10 @@ Inmofinder is a web application that allows users to search, publish, and manage
 - **CR-06** - The system shall automatically terminate a user session after 30 minutes of inactivity and shall support session renewal via refresh tokens with a configurable expiration period. 
 - **CR-07** - The system shall maintain an uptime of at least 99.5% per calendar month, excluding scheduled maintenance, which shall occur only outside designated peak usage hours.
 
+##4. Video 
+
+[Video link]()
+
+##5. Project Management
+
+Our project management can be seen in the [weekly](https://github.com/Alejoarteaga17/InmoFinder/wiki/Weeklies) reports and [retrospective]() report
