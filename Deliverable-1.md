@@ -179,10 +179,10 @@ Inmofinder is a web application that allows users to search, publish, and manage
 - **CR-06** - The system shall automatically terminate a user session after 30 minutes of inactivity and shall support session renewal via refresh tokens with a configurable expiration period. 
 - **CR-07** - The system shall maintain an uptime of at least 99.5% per calendar month, excluding scheduled maintenance, which shall occur only outside designated peak usage hours.
 
-# 4. Video 
+## 4. Video 
 
 [Video link]()
 
-# 5. Project Management
+## 5. Project Management
 
 Our project management can be seen in the [weekly](https://github.com/Alejoarteaga17/InmoFinder/wiki/Weeklies) reports and [retrospective](https://github.com/Alejoarteaga17/InmoFinder/wiki/Retrospective-reports) report
