@@ -53,9 +53,9 @@
 - **What you have planned to this week?** Help my team with deliverable 1.
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** I helped writing some of the requirements.
+- **Are you facing any problem or issues?** Time required to care a bit more about this project.
+- **What you have planned to this week?** To investigate what we could use in our project to make it better.
 
 ### Camila
 
@@ -76,9 +76,9 @@
 - **What you have planned to this week?** Try to make the homepage look prettier.
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Completed what was missing, reviewed, and improved info on the deliverable;Product Perspective, Reference, some functions among other things.
+- **Are you facing any problem or issues?** Lack of time due to other classes
+- **What you have planned to this week?** To get going with the programming part needed from me
 
 ### Camila
 
