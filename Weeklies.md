@@ -48,9 +48,9 @@
 
 ## Week 3
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** I defined some requirements and was able to configure the entire environment we'll be working in on my computer.
+- **Are you facing any problem or issues?** The only problem I had was that I had two types of Python installed on my computer, so I had some trouble compiling.
+- **What you have planned to this week?** Help my team with deliverable 1.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -71,9 +71,9 @@
 
 ## Week 4
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** I did my part of the deliverable; I essentially helped with the constraints, organized all the requirements using the MoSCoW technique, and started with the codebase.
+- **Are you facing any problem or issues?** Our biggest challenge has been time. We've wanted to do a lot more code, but we haven't been able to.
+- **What you have planned to this week?** Try to make the homepage look prettier.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
