@@ -183,7 +183,7 @@ Inmofinder is a web application that allows users to search, publish, and manage
 
 ## 4. Video 
 
-[Video link]()
+[Video link](https://youtu.be/fGc7Mol5eC0?si=mBMxZdlz1zX3fmHJ)
 
 ## 5. Project Management
 
