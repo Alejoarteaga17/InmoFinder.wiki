@@ -111,9 +111,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We completed the D1 and I had to practice the elevator pitch I was gonna say during the presentation
+- **Are you facing any problem or issues?**: Had some troubles writing and learning the pitch
+- **What you have planned to this week?**: Search info to continue the project
 
 ## Week 6
 ### Emmanuel
@@ -134,9 +134,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We talked about the main role each member of the team is going to do in the project
+- **Are you facing any problem or issues?**: Knowing what to do in the project or how to continue with it
+- **What you have planned to this week?**: Start reading the doc for the delivery 2 to avoid delays
 
 ## Week 7
 ### Emmanuel
