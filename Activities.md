@@ -4,7 +4,7 @@
 
 ## Functional Requirements
 
-Redirect to [delivery 1](https://github.com/Alejoarteaga17/InmoFinder/wiki/delivery 1)
+Redirect to Delivery 1 in [3.1 Functional Requirements](https://github.com/Alejoarteaga17/InmoFinder/wiki/Deliverable-1#31-functional-requirements)
 
 ## 3. Elevator Pitch 
 
