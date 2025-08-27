@@ -105,9 +105,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: completed delivery 1 and conducted the presentation for this delivery.
+- **Are you facing any problem or issues?**: Had some difficulty in prioritizing the functional requirements.
+- **What you have planned to this week?**: Continue gathering information to move forward with the project.
 
 ### Alejandro Arteaga
 
@@ -128,9 +128,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Agreed on which part of the project each team member will work on.
+- **Are you facing any problem or issues?**: No difficulties were encountered.
+- **What you have planned to this week?**: Begin working on Delivery 2.
 
 ### Alejandro Arteaga
 
