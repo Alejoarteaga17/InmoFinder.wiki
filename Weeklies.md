@@ -157,9 +157,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**: Looked up some websites related to our project so I can get ideas on how to continue with the project (mainly my functionalities) and also created the delivery 2 document.
+- **What work did you complete last week?**: Looked up some websites related to our project so we can get ideas on how to continue with the project (mainly my functionalities), also created the delivery 2 document so we can work on it before the due date and during class we did the models of the project.
 - **Are you facing any problem or issues?**: I've been having some troubles starting my assigned functionalities.
-- **What you have planned to this week?**: Start developing my features for this release.
+- **What you have planned to this week?**: Start developing the features for this release.
 
 ## Week 8
 ### Emmanuel
