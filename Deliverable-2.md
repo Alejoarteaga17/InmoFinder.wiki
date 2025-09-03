@@ -1,4 +1,4 @@
-DELIVERY 2
+Solution Desing + Functionality Preview
 
 ## 1. Architecture & Data
 
