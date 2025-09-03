@@ -2,9 +2,11 @@ Solution Desing + Functionality Preview
 
 ## 1. Architecture & Data
 
+<img width="600" height="500" alt="Deployment" src="https://github.com/user-attachments/assets/3ce7b4da-a322-4a1a-bb5c-1ca762db5a1b" />
 
 ### 1.1 Deployment Diagram
 
+<img width="400" height="400" alt="Components" src="https://github.com/user-attachments/assets/4259805d-6bd7-46d0-bd1f-7d50e05f0433" />
 
 ### 1.2 Component Diagram
 
