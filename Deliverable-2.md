@@ -21,7 +21,7 @@ Solution Desing + Functionality Preview
 - **How?**
 
 ## 3. Repository
-This is the [link]() to our repo, we might not be working in the main branch during this delivery but the code will be in other branch available.
+This is the [link](https://github.com/Alejoarteaga17/InmoFinder) to our repo, we might not be working in the main branch during this delivery but the code will be in other branch available.
 
 ## 4. Video 
 
