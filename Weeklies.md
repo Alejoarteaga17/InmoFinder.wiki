@@ -163,9 +163,9 @@
 
 ## Week 8
 ### Emmanuel
-- **What work did you complete last week?**: We made the diagrams for the delivery 2
-- **Are you facing any problem or issues?**: Again problems with the code implementation
-- **What you have planned to this week?**: Finish the delivery 2 document and make improvements to the project.
+- **What work did you complete last week?**: 
+- **Are you facing any problem or issues?**: 
+- **What you have planned to this week?**: 
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -180,9 +180,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: We made the diagrams for the delivery 2
+- **Are you facing any problem or issues?**: Again problems with the code implementation
+- **What you have planned to this week?**: Finish the delivery 2 document and make improvements to the project.
 
 ## Week 9
 ### Emmanuel
