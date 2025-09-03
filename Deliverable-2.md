@@ -14,6 +14,9 @@ Solution Desing + Functionality Preview
 
 
 ## 2. Mockups
+
+These are some mockups for the main pages of our project based on other projects online
+
 <img width="700" height="400" alt="Mockup 3" src="https://github.com/user-attachments/assets/628cfc73-0b17-4536-94ee-6c8b36a18096" />
 
 <img width="700" height="400" alt="Mockup 2" src="https://github.com/user-attachments/assets/88300822-535c-49f3-a903-844eb64464a1" />
