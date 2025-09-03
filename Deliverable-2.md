@@ -14,6 +14,10 @@ DELIVERY 2
 
 ## 2. MockUps
 
+- **What?**
+- **Where?**
+- **How?**
+
 ## 3. Repository
 This is the [link]() to our repo, we might not be working in the main branch during this delivery but the code will be in other branch available.
 
