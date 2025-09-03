@@ -94,9 +94,9 @@
 
 ## Week 5
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** We presented delivery 1 of the project and I made some adjustments to the requirements.
+- **Are you facing any problem or issues?** I overthought the requirements a lot and couldn't make progress on other things.
+- **What you have planned to this week?** investigate how to perform the functions assigned to me
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -117,9 +117,9 @@
 
 ## Week 6
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** While investigating, I realized that web scraping, which was what I had planned, is difficult to implement and is very easy to fail, so I will use a dataset to populate the database. I will look for the most appropriate one.
+- **Are you facing any problem or issues?** Yes, my problem was trying to do web scraping without really knowing how to do it and without knowing that there were better options.
+- **What you have planned to this week?**  As I said before, I'm going to look for a dataset and implement it next week.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -141,7 +141,7 @@
 ## Week 7
 ### Emmanuel
 - **What work did you complete last week?**
-- **Are you facing any problem or issues?**
+- **Are you facing any problem or issues?** I wanted to find a dataset with data from around the world, but it was impossible to find, so we're going to have to resign ourselves to only having houses in one country... which is the United States.
 - **What you have planned to this week?**
 
 ### Alejandro Jaramillo
