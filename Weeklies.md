@@ -99,9 +99,9 @@
 - **What you have planned to this week?** investigate how to perform the functions assigned to me
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Completed project's Delivery 1 and played with bootstrap in a personal branch
+- **Are you facing any problem or issues?** How to implement a solution for the FN
+- **What you have planned to this week?** Do research on API's and what we need for the project
 
 ### Camila
 
@@ -122,9 +122,9 @@
 - **What you have planned to this week?**  As I said before, I'm going to look for a dataset and implement it next week.
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Investigated some API's needed for the project and discussed some things with the group
+- **Are you facing any problem or issues?** Looking how to incorporate everything into something functional
+- **What you have planned to this week?** Begin working on Delivery 2.
 
 ### Camila
 
