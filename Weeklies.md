@@ -151,9 +151,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Analyzed different approaches and features to better understand how to implement our own functionalities. Took notes on what could be adapted to fit our project goals.
+- **Are you facing any problem or issues?**: Found that some of the diagrams were a little confusing, which made it slightly challenging to fully understand certain relationships and flows.
+- **What you have planned to this week?**: Begin developing the first functionalities of the project based on the research and examples gathered.
 
 ### Alejandro Arteaga
 
@@ -174,9 +174,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Worked on creating the diagrams for the project to better understand the system structure and workflow. Began exploring ways to create the mockups for the project interface.
+- **Are you facing any problem or issues?**: Finding good tools and websites to create mockups that look polished and professional was challenging. Encountered some issues with the code, which slowed down progress in certain parts of the project.
+- **What you have planned to this week?**: Complete the mockups to have a clear visual representation of the project interface. Finish Delivery 2, integrating the diagrams, mockups, and code progress into a cohesive submission.
 
 ### Alejandro Arteaga
 
