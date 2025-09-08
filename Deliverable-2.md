@@ -12,10 +12,12 @@ Solution Desing + Functionality Preview
 
 ### 1.3 Data Model
 
+<img width ="400" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/21fa55f9-4de7-4d01-8c88-ee6c920c04b8" />
+
 
 ## 2. Mockups
 
-These are some mockups for the main pages of our project based on other projects online
+These are some mockups for the main pages of our project.
 
 <img width="700" height="400" alt="Mockup 3" src="https://github.com/user-attachments/assets/628cfc73-0b17-4536-94ee-6c8b36a18096" />
 
@@ -24,7 +26,7 @@ These are some mockups for the main pages of our project based on other projects
 <img width="700" height="400" alt="Mockup 1" src="https://github.com/user-attachments/assets/60a2af11-8798-4569-b4bc-9076e34748e4" />
 
 ## 3. Repository
-This is the [link](https://github.com/Alejoarteaga17/InmoFinder) to our repo, we might not be working in the main branch during this delivery but the code will be in other branch available.
+This is the [link](https://github.com/Alejoarteaga17/InmoFinder) to our repo, we might not be working in the main branch during this delivery but the code will be in other branch available. Our last used branch is D1-miVersion
 
 ## 4. Video 
 
