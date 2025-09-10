@@ -203,9 +203,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Developed some of the main functionalities of the project and uploaded all of the parts for the delivery 2
+- **Are you facing any problem or issues?**:  Deciding which FRs implement for this presentation 
+- **What you have planned to this week?**: Continue developing the functional requirement that are based on the ones we already have 
 
 ## Week 10
 ### Emmanuel
