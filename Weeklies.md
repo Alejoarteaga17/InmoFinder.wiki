@@ -197,9 +197,9 @@
 
 ### Camila
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Successfully completed Delivery 2 and prepared the corresponding materials.
+- **Are you facing any problem or issues?**: Experienced problems with the code, which caused some delays and required extra time to debug and fix.
+- **What you have planned to this week?**: Focus on finishing the first set of requirements, ensuring they are fully implemented and tested to move forward with the next phase of the project.
 
 ### Alejandro Arteaga
 
