@@ -140,9 +140,9 @@
 
 ## Week 7
 ### Emmanuel
-- **What work did you complete last week?**
+- **What work did you complete last week?** I made the data model
 - **Are you facing any problem or issues?** I wanted to find a dataset with data from around the world, but it was impossible to find, so we're going to have to resign ourselves to only having houses in one country... which is the United States.
-- **What you have planned to this week?**
+- **What you have planned to this week?** implement the dataset
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -163,9 +163,9 @@
 
 ## Week 8
 ### Emmanuel
-- **What work did you complete last week?**: 
-- **Are you facing any problem or issues?**: 
-- **What you have planned to this week?**: 
+- **What work did you complete last week?**: I had done all the logic and implemented the code to put the data set
+- **Are you facing any problem or issues?**: The teacher told us that a dataset is very basic for the project and that we should use an API, so the past work was useless, I already deleted it.
+- **What you have planned to this week?**: connect to the MercadoLibre API
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
@@ -186,9 +186,9 @@
 
 ## Week 9
 ### Emmanuel
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** I've already managed to connect to the Mercado Libre API and it's already returning tokens to me.
+- **Are you facing any problem or issues?** The problem is that when I use the token to return properties, it keeps loading and at the moment I don't know what to do.
+- **What you have planned to this week?** Solve this problem and add the new model.
 
 ### Alejandro Jaramillo
 - **What work did you complete last week?**
