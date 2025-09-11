@@ -145,9 +145,9 @@
 - **What you have planned to this week?** implement the dataset
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Spent time working on D2
+- **Are you facing any problem or issues?** Organizing the project is a bit of a difficult ride
+- **What you have planned to this week?** Try to help my team with other things 
 
 ### Camila
 
@@ -168,9 +168,9 @@
 - **What you have planned to this week?**: connect to the MercadoLibre API
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?** Worked on implementing a new UI design so the project look appetizing to people 
+- **Are you facing any problem or issues?** Refactoring functional and style archives was a bit of a problem
+- **What you have planned to this week?** Finish front-end pages. 
 
 ### Camila
 
@@ -191,9 +191,9 @@
 - **What you have planned to this week?** Solve this problem and add the new model.
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**  Integrated login + signup to the project.
+- **Are you facing any problem or issues?** Academically heavy  week  so not much time to progress
+- **What you have planned to this week?** Connect to google maps api 
 
 ### Camila
 
