@@ -22,3 +22,9 @@ Our platform filters results by location, price, and features , ensuring users o
 <img width="773" height="781" alt="Components" src="https://github.com/user-attachments/assets/4259805d-6bd7-46d0-bd1f-7d50e05f0433" />
 
 ### 4.3 Data Persistence Diagram 
+<img width="773" height="781" alt="Model DB" scr="https://github.com/user-attachments/assets/34ae2f91-aa8c-4488-964c-8ff6782cd47e" />
+
+## 5. Brand Manual
+### 5.1 Logo
+### 5.2 Slogan
+### 5.3 Color Palle
