@@ -14,17 +14,18 @@
 1. Don't constantly confirm dates in Excel so we avoid delays in our deliveries.
 
 # Retrospective Delivery 2
+
 ### What should we keep doing ?
 
-1. 
+1. We should keep asking for opinions or reviews for the FR we are developing with the other team members
 
 ### What should we start doing ?
 
-1.
+1. We should make the FR pushes more often so the others team members dont get a big gap behind in their local version 
 
 ### What should we stop doing ?
 
-1.
+1. We should change or ask for changes for the mockups we desing or share our opinions about some changes we must do inthem
 
 # Retrospective Delivery 3
 ### What should we keep doing ?
