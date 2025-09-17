@@ -19,7 +19,7 @@ Our platform filters results by location, price, and features , ensuring users o
 <img width="1061" height="631" alt="Deployment" src="https://github.com/user-attachments/assets/3ce7b4da-a322-4a1a-bb5c-1ca762db5a1b" />
 
 ### 4.2 Component Diagram
-<img width="773" height="781" alt="Components" src="https://github.com/user-attachments/assets/4259805d-6bd7-46d0-bd1f-7d50e05f0433" />
+<img width="773" height="781" alt="Component Diagram" src="https://github.com/user-attachments/assets/78c01f19-1657-470e-a95e-77b5a193771d" />
 
 ### 4.3 Data Persistence Diagram 
 <img width="773" height="781" alt="Model DB" scr="https://github.com/user-attachments/assets/34ae2f91-aa8c-4488-964c-8ff6782cd47e" />
