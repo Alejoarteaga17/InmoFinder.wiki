@@ -8,7 +8,7 @@ Solution Desing + Functionality Preview
 
 ### 1.2 Component Diagram
 
-<img width="400" height="400" alt="Components" src="https://github.com/user-attachments/assets/4259805d-6bd7-46d0-bd1f-7d50e05f0433" />
+<img width="400" height="500" alt="Component Diagram" src="https://github.com/user-attachments/assets/43dc17d5-a4c0-4a1d-965f-7f5d39048a83" />
 
 ### 1.3 Data Model
 
