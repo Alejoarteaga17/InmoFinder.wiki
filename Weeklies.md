@@ -226,9 +226,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: I changed de Components Diagram and started thinking how to implement those changes to the project code.
+- **Are you facing any problem or issues?**: I didn´t know how to start doing the components separation.
+- **What you have planned to this week?**: Start the components separation.
 
 ## Week 11
 ### Emmanuel
@@ -249,9 +249,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: I just looked up how to make the component separation.
+- **Are you facing any problem or issues?**: Continue with the develop of the FR and making the separation of the apps.
+- **What you have planned to this week?**: Improve some FR we already have and try to separate de code in the needed apps.
 
 ## Week 12
 ### Emmanuel
