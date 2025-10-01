@@ -21,7 +21,8 @@
 
 ### What should we start doing ?
 
-1. We should make the FR pushes more often so the others team members dont get a big gap behind in their local version 
+1. We should make the FR pushes more often so the others team members dont get a big gap behind in their local version
+2. We should do more calls or meets instead of share info mostly by chat
 
 ### What should we stop doing ?
 
