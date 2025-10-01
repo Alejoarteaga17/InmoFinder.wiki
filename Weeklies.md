@@ -1,12 +1,12 @@
 ## Week 1
-### Emmanuel
+> ### Emmanuel
 - **What work did you complete last week?** Last week, I presented to my team. We discussed several ideas about the project, and we voted on which idea we were going to implement.
 
 - **Are you facing any problem or issues?** The only problem I see is that everyone has their own idea for the project. It's still a bit abstract. What we need to do next week is better define and design the project.
 
 - **What you have planned to this week?** Think about the project and how we can design and implement it.
 
-### Alejandro Jaramillo
+> ### Alejandro Jaramillo
 - **What work did you complete last week?** Formed teams, talked about what could we possibly do for a project, debated between the options, chose one democratically.
 - **Are you facing any problem or issues?** Not too many, just to pick our project.
 - **What you have planned to this week?** I've planned to be a week ahead for the rest of the semester so I can give it some proper thought about what we need to deliver.
@@ -251,7 +251,7 @@
 
 - **What work did you complete last week?**: I just looked up how to make the component separation.
 - **Are you facing any problem or issues?**: Continue with the develop of the FR and making the separation of the apps.
-- **What you have planned to this week?**: Improve some FR we already have and try to separate de code in the needed apps.
+- **What you have planned to this week?**: Improve some FR we already had and try to separate de code in the needed apps.
 
 ## Week 12
 ### Emmanuel
@@ -272,9 +272,9 @@
 
 ### Alejandro Arteaga
 
-- **What work did you complete last week?**
-- **Are you facing any problem or issues?**
-- **What you have planned to this week?**
+- **What work did you complete last week?**: Completed the separation of the based coded into two different apps (as planted on the component diagram)
+- **Are you facing any problem or issues?**: I´ve been having some troubles with the contact owner form
+- **What you have planned to this week?**: Implement the OpenAI api in the local project to extract properties information from some websites and adapt the project to use this information properly.
 
 ## Week 13
 ### Emmanuel
@@ -283,7 +283,7 @@
 - **What you have planned to this week?**
 
 ### Alejandro Jaramillo
-- **What work did you complete last week?**
+- **What work did you complete last week?**:
 - **Are you facing any problem or issues?**
 - **What you have planned to this week?**
 
@@ -300,12 +300,13 @@
 - **What you have planned to this week?**
 
 ## Week 14
-### Emmanuel
+
+> ### Emmanuel
 - **What work did you complete last week?**
 - **Are you facing any problem or issues?**
 - **What you have planned to this week?**
 
-### Alejandro Jaramillo
+> ### Alejandro Jaramillo
 - **What work did you complete last week?**
 - **Are you facing any problem or issues?**
 - **What you have planned to this week?**
