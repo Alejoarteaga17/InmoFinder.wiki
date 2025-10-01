@@ -1,12 +1,12 @@
 ## Week 1
-> ### Emmanuel
+### Emmanuel
 - **What work did you complete last week?** Last week, I presented to my team. We discussed several ideas about the project, and we voted on which idea we were going to implement.
 
 - **Are you facing any problem or issues?** The only problem I see is that everyone has their own idea for the project. It's still a bit abstract. What we need to do next week is better define and design the project.
 
 - **What you have planned to this week?** Think about the project and how we can design and implement it.
 
-> ### Alejandro Jaramillo
+### Alejandro Jaramillo
 - **What work did you complete last week?** Formed teams, talked about what could we possibly do for a project, debated between the options, chose one democratically.
 - **Are you facing any problem or issues?** Not too many, just to pick our project.
 - **What you have planned to this week?** I've planned to be a week ahead for the rest of the semester so I can give it some proper thought about what we need to deliver.
