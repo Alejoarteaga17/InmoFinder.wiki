@@ -383,7 +383,7 @@
 <details>
 <summary>Alejandro Jaramillo</summary>
 
-- **What work did you complete last week?:**
+- **What work did you complete last week?:**  
 - **Are you facing any problem or issues?:**
 - **What you have planned to this week?:**
 
@@ -421,9 +421,9 @@
 <details>
 <summary>Alejandro Jaramillo</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Investigated more ways to implement web scrapping
+- **Are you facing any problem or issues?:** Lack of real progress
+- **What you have planned to this week?:** Not much, since I have to study for others courses
 
 </details>
 
@@ -459,9 +459,9 @@
 <details>
 <summary>Alejandro Jaramillo</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Tested the changes done to the project
+- **Are you facing any problem or issues?:** Lack of time
+- **What you have planned to this week?:**  UI design for the remaining project
 
 </details>
 
