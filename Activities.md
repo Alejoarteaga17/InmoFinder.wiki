@@ -26,7 +26,7 @@ Our platform filters results by location, price, and features , ensuring users o
 
 ## 5. Brand Manual
 ### 5.1 Logo
-<img width="700" height="700" alt="InmoFinder Logo" src="https://github.com/user-attachments/assets/933e73fc-b702-4276-81af-02dddefd3a59" />
+<img width="300" height="300" alt="InmoFinder Logo" src="https://github.com/user-attachments/assets/933e73fc-b702-4276-81af-02dddefd3a59" />
 
 ### 5.2 Slogan
 “Todo el mercado inmobiliario, en un solo clic.”
