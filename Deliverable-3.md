@@ -8,11 +8,11 @@
 
 ### 1.2 Component Diagram
 
-<img width="400" height="500" alt="Component Diagram" src="https://github.com/user-attachments/assets/43dc17d5-a4c0-4a1d-965f-7f5d39048a83" />
+<img width="400" height="500" alt="Component Diagram" src="" />
 
 ### 1.3 Data Model
 
-<img width ="400" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/21fa55f9-4de7-4d01-8c88-ee6c920c04b8" />
+<img width ="400" height="400" alt="Data Model" src="" />
 
 # 2. Corporate Image
 
