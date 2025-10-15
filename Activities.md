@@ -26,10 +26,10 @@ Our platform filters results by location, price, and features , ensuring users o
 
 ## 5. Brand Manual
 ### 5.1 Logo
-<img width="1024" height="1024" alt="ChatGPT Image 14 oct 2025, 18_38_38" src="https://github.com/user-attachments/assets/933e73fc-b702-4276-81af-02dddefd3a59" />
+<img width="700" height="700" alt="InmoFinder Logo" src="https://github.com/user-attachments/assets/933e73fc-b702-4276-81af-02dddefd3a59" />
 
 ### 5.2 Slogan
 “Todo el mercado inmobiliario, en un solo clic.”
 
 ### 5.3 Color Pallete
-<img width="1221" height="117" alt="Captura de pantalla 2025-10-15 094107" src="https://github.com/user-attachments/assets/abc55901-784e-4421-a160-acba9f925538" />
+<img width="1221" height="117" alt="Color Pallete" src="https://github.com/user-attachments/assets/abc55901-784e-4421-a160-acba9f925538" />
