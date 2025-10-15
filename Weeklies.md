@@ -515,9 +515,9 @@
 <details>
 <summary>Alejandro Arteaga</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** I extracted some properties using the OpenAI Api like a web scrapper and updated the properties models for being able to upload the Json data into the project data base, we created some views and templates for the role control access
+- **Are you facing any problem or issues?:** I had some issues creating the role controled access and loading all the new information from de data base 
+- **What you have planned to this week?:** We need to change some views so we can display all the properties information in a properly way
 
 </details>
 
