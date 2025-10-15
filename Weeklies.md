@@ -391,10 +391,9 @@
 
 <details>
 <summary>Camila</summary>
-
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- *What work did you complete last week?:* Continued working on the front-end development of the project and spent time planning the next steps and considering how to proceed with the remaining tasks.
+- *Are you facing any problem or issues?:* Felt uncertain about where to start with the next parts of the project, which made it difficult to organize the workflow effectively.
+- *What you have planned to this week?:* Continue working on the remaining requirements, focusing on making steady progress and clarifying the next development steps.
 
 </details>
 
@@ -430,9 +429,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- *What work did you complete last week?:* Made significant progress on the front-end, improving the layout and interface design based on previous feedback.
+- *Are you facing any problem or issues?:* Some design inconsistencies appeared during implementation, which required additional adjustments
+- *What you have planned to this week?:* Prepare documentation and updates for the next project delivery
 
 </details>
 
