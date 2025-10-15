@@ -391,6 +391,7 @@
 
 <details>
 <summary>Camila</summary>
+
 - *What work did you complete last week?:* Continued working on the front-end development of the project and spent time planning the next steps and considering how to proceed with the remaining tasks.
 - *Are you facing any problem or issues?:* Felt uncertain about where to start with the next parts of the project, which made it difficult to organize the workflow effectively.
 - *What you have planned to this week?:* Continue working on the remaining requirements, focusing on making steady progress and clarifying the next development steps.
@@ -467,9 +468,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Conducted some basic testing to verify that everything runs smoothly and meets the project requirements.
+- **Are you facing any problem or issues?:** No difficulties were encountered this week. Everything went according to plan.
+- **What you have planned to this week?:** Start adding new features and improving existing ones based on team feedback. Work on final adjustments and documentation to prepare for the next project delivery.
 
 </details>
 
@@ -505,9 +506,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Worked on the brand identity of the project, including the logo, slogan, and color palette.
+- **Are you facing any problem or issues?:** Faced some difficulties adjusting the website colors to match the proposed palette, as certain combinations affected readability and overall design balance.
+- **What you have planned to this week?:** Continue refining the design and layout to ensure visual consistency with the brand identity.
 
 </details>
 
