@@ -14,12 +14,16 @@
 
 <img width ="400" height="400" alt="Data Model" src="" />
 
-# 2. Corporate Image
+# 2. Brand Manual
 
-## 2.1 Logo
+### 2.1 Logo
+<img width="300" height="300" alt="InmoFinder Logo" src="https://github.com/user-attachments/assets/933e73fc-b702-4276-81af-02dddefd3a59" />
 
-## 2.2 Colors
+### 2.2 Slogan
+“Todo el mercado inmobiliario, en un solo clic.”
 
+### 2.3 Color Pallete
+<img width="1221" height="117" alt="Color Pallete" src="https://github.com/user-attachments/assets/abc55901-784e-4421-a160-acba9f925538" />
 
 ## 3. Repository
 This is the [link](https://github.com/Alejoarteaga17/InmoFinder) to our repository
