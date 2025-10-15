@@ -11,8 +11,7 @@
 <img width="400" height="500" alt="Component Diagram" src="" />
 
 ### 1.3 Data Model
-
-<img width ="400" height="400" alt="Data Model" src="" />
+<img width="500" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/b48e281f-4d78-460a-ae7f-2b94be27e3d2" />
 
 # 2. Brand Manual
 
