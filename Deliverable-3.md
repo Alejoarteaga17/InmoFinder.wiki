@@ -7,8 +7,11 @@
 <img width="600" height="500" alt="Deployment" src="https://github.com/user-attachments/assets/3ce7b4da-a322-4a1a-bb5c-1ca762db5a1b" />
 
 ### 1.2 Component Diagram
+<img width="586" height="671" alt="Componentes" src="https://github.com/user-attachments/assets/99b55e83-13c0-449f-95bc-4484240a06cb" />
 
-<img width="400" height="500" alt="Component Diagram" src="" />
+- The system is divided into two main modules: Properties and Accounts, which interact to manage property listings, user authentication, and access control. 
+The Properties module handles property creation, media management, and map integration. It connects with the Properties DB.The Accounts module manages user authentication, roles, notifications, favorites, and owner contact. It interacts with the Users DB to validate user data and permissions.Both modules are linked: Properties requires user authentication from Accounts for CRUD operations, ensuring that only admins or owners can manage listings.
+The Role Control component enforces restrictions defined in the functional requirements (FR-03, FR-17), maintaining security and proper data access, other connections are made in the same component or are the exact FR.
 
 ### 1.3 Data Model
 <img width="500" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/b48e281f-4d78-460a-ae7f-2b94be27e3d2" />
