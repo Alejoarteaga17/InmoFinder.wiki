@@ -374,9 +374,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Last week I fixed the API connection issue.
+- **Are you facing any problem or issues?:** Yes, after connecting, I realized that the Mercado Libre token doesn't work for listing homes; that's private.
+- **What you have planned to this week?:** Find another way to list homes on our site.
 
 </details>
 
@@ -412,9 +412,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** I've found some places to do web scraping, I'm trying to implement the code.
+- **Are you facing any problem or issues?:** No, just that I haven't finished implementing it yet, so I don't know how it will turn out.
+- **What you have planned to this week?:** Continue implementing the code for web scraping.
 
 </details>
 
@@ -450,9 +450,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Last week I found that the website I had used doesn't provide the right information about the houses, especially the images.
+- **Are you facing any problem or issues?:** It doesn't provide the images of the houses.
+- **What you have planned to this week?:** Meet with the teacher and see what he says about this problem.
 
 </details>
 
@@ -488,9 +488,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** My team helped me with the web scraping issue. We managed to get a JSON with several houses and several images. I helped call them from the frontend.
+- **Are you facing any problem or issues?:** In this case, no.
+- **What you have planned to this week?:** Create embeddings for each of the houses to improve our search engine in the future.
 
 </details>
 
