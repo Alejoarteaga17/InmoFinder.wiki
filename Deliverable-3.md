@@ -13,6 +13,10 @@
 ### 1.3 Data Model
 <img width="500" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/b48e281f-4d78-460a-ae7f-2b94be27e3d2" />
 
+- The data model was updated to include the entities ContactMessage and Favorite, establishing explicit relationships between User and Property for contact requests and saved properties.
+Additional foreign key relations were defined between Property and MediaProperty, and between User and Property (as owner).
+These changes ensure full alignment with the system’s functional requirements (FN-10, FN-11, FN-17, FN-23, FN-24). We also changed the main structure because we had to make some big changes in the models after the properties information extraction.
+
 # 2. Brand Manual
 
 ### 2.1 Logo
