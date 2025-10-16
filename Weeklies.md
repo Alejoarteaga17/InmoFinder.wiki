@@ -383,9 +383,9 @@
 <details>
 <summary>Alejandro Jaramillo</summary>
 
-- **What work did you complete last week?:**  
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**  Continued working on the front-end
+- **Are you facing any problem or issues?:**  Fighting with styles
+- **What you have planned to this week?:** Continue working on the remaining requirements
 
 </details>
 
@@ -497,9 +497,9 @@
 <details>
 <summary>Alejandro Jaramillo</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Continued working on the F.R for the project
+- **Are you facing any problem or issues?:** Time consumed while programming
+- **What you have planned to this week?:** Finish the F.R needed for the deliverable
 
 </details>
 
