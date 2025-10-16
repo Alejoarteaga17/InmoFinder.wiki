@@ -14,7 +14,9 @@ The Properties module handles property creation, media management, and map integ
 The Role Control component enforces restrictions defined in the functional requirements (FR-03, FR-17), maintaining security and proper data access, other connections are made in the same component or are the exact FR.
 
 ### 1.3 Data Model
-<img width="500" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/b48e281f-4d78-460a-ae7f-2b94be27e3d2" />
+
+
+<img width="500" height="400" alt="Data Model" src="https://github.com/user-attachments/assets/5d08e444-ba55-4f71-aeb5-ccaf512ecdd9" />
 
 - The data model was updated to include the entities ContactMessage and Favorite, establishing explicit relationships between User and Property for contact requests and saved properties.
 Additional foreign key relations were defined between Property and MediaProperty, and between User and Property (as owner).
