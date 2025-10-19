@@ -3,8 +3,9 @@
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram
+<img width="600" height="500" alt="Deploy" src="https://github.com/user-attachments/assets/5f2cc5d1-9002-493f-b293-2791155dceec" />
 
-<img width="600" height="500" alt="Deployment" src="https://github.com/user-attachments/assets/3ce7b4da-a322-4a1a-bb5c-1ca762db5a1b" />
+- We added the new tables from the models.py files and change de scrapping API to the openAI API
 
 ### 1.2 Component Diagram
 <img width="586" height="671" alt="Componentes" src="https://github.com/user-attachments/assets/99b55e83-13c0-449f-95bc-4484240a06cb" />
