@@ -39,7 +39,7 @@ This is the [link](https://github.com/Alejoarteaga17/InmoFinder) to our reposito
 
 ## 4. Video 
 
-Here it is the [Video link.]()
+Here it is the [Video link.](https://youtu.be/SLhm112f2_k)
 
 ## 5. Project management
 
