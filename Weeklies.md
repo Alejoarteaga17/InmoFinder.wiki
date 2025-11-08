@@ -544,9 +544,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**Focused on improving several details in the front-end, refining the layout and user interface to make the platform look cleaner and more consistent.
+- **Are you facing any problem or issues?:**No issues at the moment.
+- **What you have planned to this week?:**Review all possible improvements that can be made to enhance the platform and polish the Home and Favorites sections to ensure a better user experience and visual consistency.
 
 </details>
 
@@ -582,9 +582,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**Ensured all project components are connected and functional.
+- **Are you facing any problem or issues?:**minor difficulties merging changes in the code when collaborating with other teammates
+- **What you have planned to this week?:**Start testing the full system to identify any possible errors or improvements and collect feedback from team members or users to refine the final version.
 
 </details>
 
@@ -621,9 +621,9 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**Worked on improving the navigation and responsiveness of the website to make it more user-friendly and made small design adjustments to ensure that all sections maintain a consistent visual style
+- **Are you facing any problem or issues?:**No difficulties encountered during the last phase of development.
+- **What you have planned to this week?:**Verify and test all final functionalities to make sure the system works correctly and meets all requirements.
 
 </details>
 
