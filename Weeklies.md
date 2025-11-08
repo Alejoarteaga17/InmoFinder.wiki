@@ -621,7 +621,7 @@
 <details>
 <summary>Camila</summary>
 
-- **What work did you complete last week?:**Worked on improving the navigation and responsiveness of the website to make it more user-friendly and made small design adjustments to ensure that all sections maintain a consistent visual style
+- **What work did you complete last week?:** Worked on improving the navigation and responsiveness of the website to make it more user-friendly and made small design adjustments to ensure that all sections maintain a consistent visual style
 - **Are you facing any problem or issues?:**No difficulties encountered during the last phase of development.
 - **What you have planned to this week?:**Verify and test all final functionalities to make sure the system works correctly and meets all requirements.
 
