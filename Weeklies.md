@@ -553,9 +553,9 @@
 <details>
 <summary>Alejandro Arteaga</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**Completed the merge from all the working branches up to the main branch for the delivery presentation
+- **Are you facing any problem or issues?:**Deciding how to keep working and on what 
+- **What you have planned to this week?:**Improve some details on the front
 
 </details>
 
@@ -591,9 +591,9 @@
 <details>
 <summary>Alejandro Arteaga</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**I looked up how to implement the embedding manually for the project
+- **Are you facing any problem or issues?:**Creating the embeddings for the property search
+- **What you have planned to this week?:**Make some changes in the front, improve some details in the landing page
 
 </details>
 
@@ -630,9 +630,9 @@
 <details>
 <summary>Alejandro Arteaga</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:**The search bar uses the embeddings for the properties(no API generated), changed the login/register UI and added some pictures, changed the home page and improve the view of the properties, added the last viewed properties display and added the option to edit the profile information and change the password(without verification just need login) 
+- **Are you facing any problem or issues?:**The front updates can get better
+- **What you have planned to this week?:**Improve the front, change some templates and add some extra functionalities that we see can be usefull
 
 </details>
 
