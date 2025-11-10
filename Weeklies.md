@@ -526,9 +526,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** Well, last week I did some testing with the embeddings for each of the houses, but I decided to make a change with Alejo and now I'm going to implement another feature.
+- **Are you facing any problem or issues?:** Yes, generating the embeddings was complex for me last week; in fact, I failed to generate some embeddings for certain houses.
+- **What you have planned to this week?:** To start researching how to handle all the email sending. I was looking at an option called SendGrid, but I'm still not sure.
 
 </details>
 
@@ -564,9 +564,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** I already researched SendGrid, but I wasn't entirely convinced because the server received my requests, but Gmail rejected the emails. So, I decided to start writing manual code for sending emails.
+- **Are you facing any problem or issues?:** Yes, the difficulty was trying to get Gmail to accept emails sent through SendGrid because the email address I was sending from didn't comply with DMARC standards.
+- **What you have planned to this week?:** To continue implementing all the functional requirements we have for email.
 
 </details>
 
@@ -603,9 +603,9 @@
 <details>
 <summary>Emmanuel</summary>
 
-- **What work did you complete last week?:**
-- **Are you facing any problem or issues?:**
-- **What you have planned to this week?:**
+- **What work did you complete last week?:** I created the function to send contact emails, store these emails in the database, and also one that sends an email to the property owner when someone makes a change to the property.
+- **Are you facing any problem or issues?:** No.
+- **What you have planned to this week?:** To complete the final email-related functionality, which is verifying the email account when a user registers.
 
 </details>
 
