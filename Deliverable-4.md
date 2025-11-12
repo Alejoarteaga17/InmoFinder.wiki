@@ -1,7 +1,34 @@
 **MVP + Documentation**
 ## 1. Project Requirements
 
-<img width="600" height="500" alt="FR Table" src="" />
+
+| Requirement Identifier | Requirement Description | Developed | Sprint |
+|------------------------|--------------------------|------------|---------|
+| FR01 | The Inmofinder system shall allow users to search for properties without registration | Yes | 1 - 2 |
+| FR02 | The Inmofinder system shall display property details including gallery of images, videos, full description, price, contact button, and location on a map; contact details will only be shown to registered users. | Yes | 1 - 2 |
+| FR03 | The Inmofinder system shall allow registered agents to publish properties with images, description, amenities, geolocation, and contact data. | Yes | 3 |
+| FR04 | The Inmofinder system shall import property listings from authorized external websites using web scraping processes, apply normalization rules, and deduplicate existing listings | Yes | 2 - 3 |
+| FR05 | The Inmofinder system shall allow users to register using the required information. | Yes | 2 |
+| FR06 | The Inmofinder system shall provide role-based access control (RBAC) for actions (buyer, owner, agent, admin) | Yes | 3 |
+| FR07 | The Inmofinder system shall allow filtering search results by price, location, property type, number of rooms, area (m²), availability date, and additional features (e.g., garage, pets). | Yes | 2 |
+| FR08 | The Inmofinder system shall have a responsive UI that adapts to desktop and mobile and supports different screens. | Yes | 2 - 4 |
+| FR09 | The InmoFinder system shall send a confirmation mail for registered users. | Yes | 4 |
+| FR10 | The Inmofinder system shall provide a “Contact Owner/Agent” button for registered users, which sends the user’s contact information and message to the property owner/agent. | Yes | 3 - 4 |
+| FR11 | The Inmofinder system shall notify the property owner/agent via email when a registered user sends a contact request. | Yes | 4 |
+| FR12 | The Inmofinder system shall restrict the display of property owner/agent contact information to registered users only | Yes | 3 |
+| FR13 | The Inmofinder system shall maintain an audit trail for critical operations (create/edit/delete listing, user verification). | Yes | 3 - 4 |
+| FR14 | The Inmofinder system shall allow uploading up to 10 images per property and generate resized thumbnails and optimized web formats. |  | 4 |
+| FR15 | The Inmofinder system shall allow owners to notify any update or changes in their properties. | Yes | 4 |
+| FR16 | The InmoFinder system shall allow users to sign up using Google, Facebook, or email/password | No | N/A |
+| FR17 | The Inmofinder system shall allow administrators to manage (approve/reject/edit/delete) property listings and users, and to see audit logs of actions. | Yes | 3 |
+| FR18 | The Inmofinder system shall provide property recommendations to users based on their search and browsing history or using an AI-based recommendation engine. |  | 4 |
+| FR19 | The Inmofinder system shall allow users to report suspicious listings and flag them for moderation. | No | N/A |
+| FR20 | The Inmofinder system shall implement rate-limiting and anti-scraping protections on its own public endpoints to prevent abuse. | No | N/A |
+| FR21 | The Inmofinder system should integrate Google Maps API (or any maps API) to geolocate and show property positions. | Yes | 4 |
+| FR22 | The Inmofinder system shall allow advanced search combining multiple filters or full-text search on descriptions | Yes | 3 |
+| FR23 | The Inmofinder system shall store all contact requests in the database, including user ID, property ID, message content, and timestamp | Yes | 4 |
+| FR24 | The Inmofinder system shall allow users to mark properties as favorites and view them in a personal list. | Yes | 3 |
+
 
 ## 2. System Desing
 
