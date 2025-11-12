@@ -51,7 +51,12 @@
 
 # 3. Usabilty Analysis
 
-<img width="800" height="600" alt="Usability table" src="" />
+| Action | Comment/Observation | Possible improvement | Improvement implementation |
+|--------|----------------------|----------------------|-----------------------------|
+| Buscar una propiedad y aplicar algún filtro | La navegación es fácil, los filtros funcionan bien y es fácil buscar en la barra de búsqueda y luego entrar a cada propiedad a leer | La forma en la que presentamos la información de la propiedad es muy simple y muy compacta |  |
+| Agrega y elimina una propiedad de tu lista de favoritos | Es fácil navegar entre propiedades y agregarla a favoritos con el ícono desde el home page y quitarla desde la página de favoritos | La opción de agregar a favoritos también debería estar disponible dentro de la propiedad |  |
+| Agregar o editar la información de perfil | Me gustó mucho, siento que la información es la requerida para ser contactada | Usar más los colores de la marca en las pantallas de perfil, mejorar interfaz |  |
+| Enviar un mensaje de contacto a una propiedad | Es fácil de encontrar el botón, no te pierdes, es breve | Poder elegir el medio de contacto, puede estar más arriba o disponerse en diferentes lugares, la opción de que te contacten y no solo tú contactar |  |
 
 
 ## 4. Repository
@@ -64,7 +69,7 @@ Here it is the [Video link.]()
 ## 6. Project management
 
 ### 6.1 BackLog
-- Here's our [BackLog]() table 
+- Here's our [BackLog](https://github.com/Alejoarteaga17/InmoFinder/projects?query=is%3Aopen) table 
 
 ### 6.2 Weeklies
 - These are the [weeklies](https://github.com/Alejoarteaga17/InmoFinder/wiki/Weeklies) 
