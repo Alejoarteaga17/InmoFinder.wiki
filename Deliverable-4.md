@@ -40,6 +40,8 @@
 ### 1.2 Implementation View
 
 <img width="586" height="671" alt="Componentes" src="https://github.com/user-attachments/assets/99b55e83-13c0-449f-95bc-4484240a06cb" />
+<img width="2752" height="2768" alt="image" src="https://github.com/user-attachments/assets/dc3b48b1-233d-40a9-b0c4-a2c805dd801d" />
+
 
 
 
